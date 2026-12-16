@@ -1,0 +1,40 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+/build
+
+# Environment & Local Secrets
+.env
+.env*.local
+
+# Logs & Debug
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+*.pyc
+
+# ==============================================================================
+# MANDATORY GRID DATA LICENSE GUARDRAILS (DO NOT REMOVE)
+# Official Sky's The Limit 2026 GRID data is proprietary and MUST NEVER be
+# committed or pushed to GitHub. Keep raw data outside this repo (STL_DATA_DIR)
+# and keep all locally parsed GRID caches inside .local-grid-cache/ (ignored).
+# ==============================================================================
+*.jsonl.zst
+*.zst
+*.jsonl
+stl-hackathon-2026-grid-starter/
+.local-grid-cache/
+data/grid/
+meta/
+series.csv
+val-ability-supplements/
+.env.local
