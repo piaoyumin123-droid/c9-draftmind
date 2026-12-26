@@ -1,5 +1,7 @@
 # C9 DraftMind — Cloud9 League of Legends Macro Scouting & Fearless Draft Copilot
 
+🚀 **[Live Demo (Vercel)](https://c9-draftmind.vercel.app/)** · 🎬 **[Demo Video (YouTube)](https://youtu.be/y9WybI1WBvE)** · 📖 **[AI Workflow Story](AI_SHOWCASE.md)**
+
 > **中文简介**：Cloud9 × JetBrains 2026 黑客松参赛作品——英雄联盟职业战队宏观情报分析与「无畏征召（Fearless Draft）」BP 决策辅助工作台（Next.js + Python）。
 
 **Category 2 submission** for the Cloud9 × JetBrains: Sky's The Limit Hackathon 2026.
